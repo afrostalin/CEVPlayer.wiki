@@ -12,5 +12,6 @@
 **Flownodes and component overview** 
 * [2DVideoPlayer flownode](https://github.com/afrostalin/CryVideoPlugin/wiki/2DVidePlayer-flownode-overview)
 * [TextureVideoPlayer flownode](https://github.com/afrostalin/CryVideoPlugin/wiki/TextureVideoPlayer-flownode-overview)
+* [TextureVideoPlayer component](https://github.com/afrostalin/CryVideoPlugin/wiki/TextureVideoPlayer-component)
 
 **Other**
