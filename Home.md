@@ -15,3 +15,4 @@
 * [TextureVideoPlayer component](https://github.com/afrostalin/CryVideoPlugin/wiki/TextureVideoPlayer-component)
 
 **Other**
+* [Console commands & variables](https://github.com/afrostalin/CryVideoPlugin/wiki/Console-commands-&-variables)
