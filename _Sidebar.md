@@ -1,4 +1,4 @@
-# CryVideoPlugin wiki
+# WIKI
 
 * [Home](https://github.com/afrostalin/CryVideoPlugin/wiki)
 
