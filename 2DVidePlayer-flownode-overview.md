@@ -4,10 +4,10 @@
 * This flownode used for playing video to screen (for logotypes/intro movies)
 
 # Inputs
-* `Play` - trigger for start play video to screen
-* `Pause` - trigger for pause playing video
-* `Resume` - trigger for resume paused video
-* `Stop` - trigger for stop video
+* `Play` - start play video to screen
+* `Pause` - pause playing video
+* `Resume` - resume paused video
+* `Stop` - stop video
 * `Filename` - video file name without extension and folder (all videos should be in `Videos` folder)
 * `Preload File` - if set to true - before playing video will be download to memory
 * `Loop File` - set it to true for looping video
@@ -17,7 +17,7 @@
 * `Can Be Paused` - set it to true if video can be paused/resumed by press space button
 
 # Outputs
-* `Start play` - executed when video start playing
-* `Paused` - executed when video paused
-* `Resumed` - executed when video resumed
-* `Stopped` - executed when video stopped
+* `Start play` - execute when video start playing
+* `Paused` - execute when video paused
+* `Resumed` - execute when video resumed
+* `Stopped` - execute when video stopped
