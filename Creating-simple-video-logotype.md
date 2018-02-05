@@ -29,3 +29,4 @@
 ![](https://pp.userapi.com/c841631/v841631477/64951/NCeRbQE0H0g.jpg)
 * Start you game and test it!
 
+![](https://pp.userapi.com/c841631/v841631477/6497c/seIU5JnaR8k.jpg)
