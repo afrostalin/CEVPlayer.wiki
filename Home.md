@@ -1,18 +1,18 @@
 # CryVideoPlugin wiki
 **Home page** 
-* [Home](https://github.com/afrostalin/CryVideoPlugin/wiki)
+* [Home](https://github.com/afrostalin/CryVideoPlayer/wiki)
 
 **Tutorials** 
-* [Creating simple video logotype with ui actions](https://github.com/afrostalin/CryVideoPlugin/wiki/Creating-simple-video-logotype)
-* [Creating simple in-game TV with flowgraph logic](https://github.com/afrostalin/CryVideoPlugin/wiki/Creating-simple-in-game-TV-(Flowgraph))
-* [Creating simple in-game TV with components system](https://github.com/afrostalin/CryVideoPlugin/wiki/Creating-simple-in-game-TV-(Components-system))
-* [Play video file from c++](https://github.com/afrostalin/CryVideoPlugin/wiki/Play-video-file-to-screen-from-CPP)
+* [Creating simple video logotype with ui actions](https://github.com/afrostalin/CryVideoPlayer/wiki/Creating-simple-video-logotype)
+* [Creating simple in-game TV with flowgraph logic](https://github.com/afrostalin/CryVideoPlayer/wiki/Creating-simple-in-game-TV-(Flowgraph))
+* [Creating simple in-game TV with components system](https://github.com/afrostalin/CryVideoPlayer/wiki/Creating-simple-in-game-TV-(Components-system))
+* [Play video file from c++](https://github.com/afrostalin/CryVideoPlayer/wiki/Play-video-file-to-screen-from-CPP)
 
 
 **Flownodes and component overview** 
-* [2DVideoPlayer flownode](https://github.com/afrostalin/CryVideoPlugin/wiki/2DVidePlayer-flownode-overview)
-* [TextureVideoPlayer flownode](https://github.com/afrostalin/CryVideoPlugin/wiki/TextureVideoPlayer-flownode-overview)
-* [TextureVideoPlayer component](https://github.com/afrostalin/CryVideoPlugin/wiki/TextureVideoPlayer-component)
+* [2DVideoPlayer flownode](https://github.com/afrostalin/CryVideoPlayer/wiki/2DVidePlayer-flownode-overview)
+* [TextureVideoPlayer flownode](https://github.com/afrostalin/CryVideoPlayer/wiki/TextureVideoPlayer-flownode-overview)
+* [TextureVideoPlayer component](https://github.com/afrostalin/CryVideoPlayer/wiki/TextureVideoPlayer-component)
 
 **Other**
-* [Console commands & variables](https://github.com/afrostalin/CryVideoPlugin/wiki/Console-commands-&-variables)
+* [Console commands & variables](https://github.com/afrostalin/CryVideoPlayer/wiki/Console-commands-&-variables)
