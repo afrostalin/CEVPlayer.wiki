@@ -1,4 +1,4 @@
-![](https://pp.userapi.com/c841522/v841522104/66f60/XmegubUxcf8.jpg)
+![](https://pp.userapi.com/c841522/v841522104/66f58/_C39ay_Ry6g.jpg)
 
 # Description
 * This flownode used for playing video to screen (for logotypes/intro movies)
