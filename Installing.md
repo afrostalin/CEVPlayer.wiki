@@ -1,10 +1,10 @@
 * Download latest CryVideoPlayer release version [here](https://github.com/afrostalin/CryVideoPlayer/releases)
-* Copy `CryVideoPlayer .dll`, `avutil-54.dll`, `swscale-3.dll` from `bin/win_x64` folder to you project bin folder
+* Copy `CryVideoPlayer.dll`, `avutil-54.dll`, `swscale-3.dll` from `bin/win_x64` folder to you project bin folder
 
-![](https://pp.userapi.com/c841631/v841631477/6496a/X7OIUYaQEZM.jpg)
+![](https://pp.userapi.com/c841634/v841634559/644e4/QZpn_4YH7zc.jpg)
 * Also copy `avutil-54.dll`, `swscale-3.dll` to `CRYENGINE/bin/win_x64` folder
 
-![](https://pp.userapi.com/c841631/v841631477/64972/SCIw_6QKwAQ.jpg)
+![](https://pp.userapi.com/c841634/v841634559/644f0/Pl6Tw7j16PQ.jpg)
 * Include CryVideoPlayer.dll in you .cryproject file
 ```bash
 {
