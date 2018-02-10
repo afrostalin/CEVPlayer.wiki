@@ -13,6 +13,7 @@
 ![](https://pp.userapi.com/c841436/v841436559/63d40/y08BYERillg.jpg)
 * Setup model and material
 ![](https://pp.userapi.com/c841436/v841436559/63d49/IK8OgMiPSrU.jpg)
+
 * Open material for you object in editor and setup diffuse texture from you TextureVideoPlayer component
 ![](https://pp.userapi.com/c841436/v841436559/63d52/AEBfMzqEIS0.jpg)
 * Save all, jump to game and test it!
