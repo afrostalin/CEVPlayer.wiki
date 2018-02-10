@@ -9,7 +9,7 @@
 ![](https://pp.userapi.com/c841631/v841631477/64948/3k9NMXXzE2A.jpg)
 * Create simple logic and save it. When system start - play you logo. See also flownode overview [here](https://github.com/afrostalin/CryVideoPlugin/wiki/2DVidePlayer-flownode-overview)
 
-![](https://pp.userapi.com/c841631/v841631477/64951/NCeRbQE0H0g.jpg)
+![](https://pp.userapi.com/c841439/v841439559/6900c/bwcUKZlx674.jpg)
 * Start you game and test it!
 
 ![](https://pp.userapi.com/c841631/v841631477/6497c/seIU5JnaR8k.jpg)
