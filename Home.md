@@ -1,4 +1,4 @@
-# CryVideoPlayer wiki
+# CryVideoPlayer WIKI
 **Home page** 
 * [Home](https://github.com/afrostalin/CryVideoPlayer/wiki)
 
