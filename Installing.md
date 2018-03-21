@@ -1,15 +1,15 @@
 * Download latest CEVPlayer release version [here](https://github.com/afrostalin/CryVideoPlayer/releases)
-* Copy `CEVPlayer .dll`, `avutil-54.dll`, `swscale-3.dll` from `bin/win_x64` folder to you project bin folder
+* Copy `CEVPlayer.dll`, `avutil-54.dll`, `swscale-3.dll` from `bin/win_x64` folder to you project bin folder
 
 ![](https://pp.userapi.com/c841634/v841634559/644e4/QZpn_4YH7zc.jpg)
 * Also copy `avutil-54.dll`, `swscale-3.dll` to `CRYENGINE/bin/win_x64` folder
 
 ![](https://pp.userapi.com/c841634/v841634559/644f0/Pl6Tw7j16PQ.jpg)
-* Include CEVPlayer .dll in you .cryproject file
+* Include CEVPlayer.dll in you .cryproject file
 ```bash
 {
     "type": "EPluginType::Native",
-    "path": "bin/win_x64/CEVPlayer .dll"
+    "path": "bin/win_x64/CEVPlayer.dll"
 }
 ```
 * Go to assets folder and create `Videos` folder
