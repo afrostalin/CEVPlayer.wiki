@@ -13,6 +13,7 @@
 **Flownodes and component overview** 
 * [2DVideoPlayer flownode](https://github.com/afrostalin/CEVPlayer/wiki/2DVidePlayer-flownode-overview)
 * [TextureVideoPlayer flownode](https://github.com/afrostalin/CEVPlayer/wiki/TextureVideoPlayer-flownode-overview)
+* [FlashVideoPlayer flownode](https://github.com/afrostalin/CEVPlayer/wiki/FlashVideoPlayer-flownode-overview)
 * [TextureVideoPlayer component](https://github.com/afrostalin/CEVPlayer/wiki/TextureVideoPlayer-component)
 
 **Other**
