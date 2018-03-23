@@ -12,9 +12,10 @@
 
 
 **Flownodes and component overview** 
-* [2DVideoPlayer flownode](https://github.com/afrostalin/CryVideoPlayer/wiki/2DVidePlayer-flownode-overview)
-* [TextureVideoPlayer flownode](https://github.com/afrostalin/CryVideoPlayer/wiki/TextureVideoPlayer-flownode-overview)
-* [TextureVideoPlayer component](https://github.com/afrostalin/CryVideoPlayer/wiki/TextureVideoPlayer-component)
+* [2DVideoPlayer flownode](https://github.com/afrostalin/CEVPlayer/wiki/2DVidePlayer-flownode-overview)
+* [TextureVideoPlayer flownode](https://github.com/afrostalin/CEVPlayer/wiki/TextureVideoPlayer-flownode-overview)
+* [FlashVideoPlayer flownode](https://github.com/afrostalin/CEVPlayer/wiki/FlashVideoPlayer-flownode-overview)
+* [TextureVideoPlayer component](https://github.com/afrostalin/CEVPlayer/wiki/TextureVideoPlayer-component)
 
 **Other**
 * [Console commands & variables](https://github.com/afrostalin/CryVideoPlayer/wiki/Console-commands-&-variables)
