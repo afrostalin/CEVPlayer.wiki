@@ -1,4 +1,4 @@
-* Download latest CEVPlayer release version [here](https://github.com/afrostalin/CryVideoPlayer/releases)
+* Download latest CEVPlayer release version [here](https://github.com/afrostalin/CryVideoPlayer/releases) or in [marketplace](https://www.cryengine.com/marketplace/cryvideo-plugin)
 * Copy `CEVPlayer.dll`, `avutil-54.dll`, `swscale-3.dll` from `bin/win_x64` folder to you project bin folder
 
 ![](https://pp.userapi.com/c847019/v847019247/9077/4oBCJoTtyWY.jpg)
