@@ -4,8 +4,8 @@
 * [Home](https://github.com/afrostalin/CryVideoPlayer/wiki)
 
 **Tutorials** 
-* [Installing (CRYENGINE 5.4-5.5)](https://github.com/afrostalin/CEVPlayer/wiki/Installing-(CRYENGINE-5.4-&-5.5))
-* [Installing (CRYENGINE 5.3)](https://github.com/afrostalin/CEVPlayer/wiki/Installing-(CRYENGINE-5.3))
+* [Installing for CRYENGINE 5.4-5.5](https://github.com/afrostalin/CEVPlayer/wiki/Installing-(CRYENGINE-5.4-&-5.5))
+* [Installing for CRYENGINE 5.3](https://github.com/afrostalin/CEVPlayer/wiki/Installing-(CRYENGINE-5.3))
 * [Creating simple video logotype with ui actions](https://github.com/afrostalin/CryVideoPlayer/wiki/Creating-simple-video-logotype)
 * [Creating simple in-game TV with flowgraph logic](https://github.com/afrostalin/CryVideoPlayer/wiki/Creating-simple-in-game-TV-(Flowgraph))
 * [Creating simple in-game TV with components system](https://github.com/afrostalin/CryVideoPlayer/wiki/Creating-simple-in-game-TV-(Components-system))
